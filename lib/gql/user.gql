@@ -1,0 +1,10 @@
+mutation createUser($input:CreateUserInput!){
+  createUser(createUserInput:$input){
+    _id
+    username
+    company{
+      name
+    }
+    status
+  }
+}

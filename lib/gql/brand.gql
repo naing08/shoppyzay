@@ -1,0 +1,16 @@
+query getAllBrands($filter:BrandFilter,$paging:OffsetPaging!){
+  getAllBrands(filter:$filter,paging:$paging){
+    pageInfo{
+      hasNextPage
+      hasPreviousPage
+    }
+    nodes{
+      _id
+      code
+      name
+      description
+      image_url
+      status
+    }
+  }
+}

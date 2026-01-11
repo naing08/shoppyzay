@@ -1,0 +1,13 @@
+mutation login($data:LoginInputDTO!){
+  login(input:$data){
+    accessToken
+    refreshToken
+    adminUser{
+      _id
+      username
+      role
+      companyId
+    }
+    customerId
+  }
+}

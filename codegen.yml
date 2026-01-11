@@ -1,0 +1,16 @@
+schema: https://shoppylife-api.sourcenetsol.com/graphql
+generates:
+  ./src/generated/adminService.ts:
+    documents: ./src/gql/*.gql
+    config:
+      withHooks: true
+      withComponent: false
+      withHOC: false
+      namingConvention:
+        enumValues: keep
+    plugins:
+      - typescript:
+          namingConvention:
+            enumValues: keep
+      - typescript-operations
+      - typescript-react-apollo

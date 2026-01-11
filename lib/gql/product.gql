@@ -1,0 +1,42 @@
+query getAllProducts($filter:ProductFilter,$paging:OffsetPaging!){
+  getAllProducts(filter:$filter,paging:$paging){
+    nodes{
+      _id
+      name
+      description
+      uom
+      image_url
+      balanceQty
+      sellingPrice
+      category{
+        _id
+        name
+      }
+      brand{
+        _id
+        name
+      }
+    }
+  }
+}
+
+
+query getProduct($id:String!){
+  getProduct(id:$id){
+     _id
+      name
+      description
+      uom
+      image_url
+      sellingPrice
+      balanceQty
+      category{
+        _id
+        name
+      }
+      brand{
+        _id
+        name
+      }
+  }
+}
